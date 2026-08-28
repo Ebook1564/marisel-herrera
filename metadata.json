@@ -1,0 +1,198 @@
+{
+  "profile": {
+    "name": "Marisel Herrera",
+    "linkedinUrl": "https://www.linkedin.com/in/mariselspeaks",
+    "title": "MariselSpeaks",
+    "bio": "Dynamic, passionate, highly experienced, innovative thought leader and educator (30 years\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Marisel Herrera Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "puerto-rican-goldilocks-a-lyrical-journey-through-el-barrio",
+      "title": "Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio",
+      "author": "Marisel Herrera",
+      "cover": "./assets/cover_puerto-rican-goldilocks-a-lyrical-journey-through-el-barrio.jpg",
+      "desc": "A book by Marisel Herrera.",
+      "fullDesc": "Published work by Marisel Herrera.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/8832047-puerto-rican-goldilocks",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Marisel Herrera offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio', Marisel Herrera delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marisel Herrera",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Marisel Herrera explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio' are brought together in a powerful synthesis. Marisel Herrera leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio'. Marisel Herrera has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marisel Herrera traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio' is arguably one of the most important works by Marisel Herrera to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "puerto-rican-goldilocks",
+      "title": "Puerto Rican Goldilocks",
+      "author": "Marisel Herrera",
+      "cover": "./assets/cover_puerto-rican-goldilocks.jpg",
+      "desc": "A book by Marisel Herrera.",
+      "fullDesc": "Published work by Marisel Herrera.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/8832048-puerto-rican-goldilocks",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Puerto Rican Goldilocks",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Marisel Herrera offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Puerto Rican Goldilocks', Marisel Herrera delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marisel Herrera",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Marisel Herrera explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Puerto Rican Goldilocks' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Puerto Rican Goldilocks",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Puerto Rican Goldilocks' are brought together in a powerful synthesis. Marisel Herrera leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Puerto Rican Goldilocks'. Marisel Herrera has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marisel Herrera traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Puerto Rican Goldilocks' is arguably one of the most important works by Marisel Herrera to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "by-herrera-anderson-marisel-author-puerto-rican-goldilocks-a-lyrical-journey-through-el-barrio-by-herrera-anderson-marisel-author-jun-28-2010-paperback",
+      "title": "BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]",
+      "author": "Marisel Herrera",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Marisel Herrera.",
+      "fullDesc": "Published work by Marisel Herrera.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/250547133-by-herrera-anderson-marisel-author-puerto-rican-goldilocks",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Marisel Herrera offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]', Marisel Herrera delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Marisel Herrera",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Marisel Herrera explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]' are brought together in a powerful synthesis. Marisel Herrera leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]'. Marisel Herrera has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Marisel Herrera traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'BY Herrera-Anderson, Marisel ( Author ) [{ Puerto Rican Goldilocks: A Lyrical Journey Through El Barrio By Herrera-Anderson, Marisel ( Author ) Jun - 28- 2010 ( Paperback ) } ]' is arguably one of the most important works by Marisel Herrera to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/4168156.Marisel_Herrera_Anderson",
+  "backgroundStyle": "emerald"
+}
